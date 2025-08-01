@@ -1,0 +1,111 @@
+/* Main Container */
+.skills-container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+}
+
+/* Navbar with Logo */
+.navbar {
+  display: flex;
+  align-items: center;
+  padding: 15px 30px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  position: fixed; /* Ensures it stays at the top */
+  top: 0;
+  left: 0;
+  z-index: 10;
+}
+
+.logo {
+  height: 50px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+/* Header */
+h1 {
+  text-align: center;
+  color: #333;
+  font-size: 2.5rem;
+  margin-top: 80px; /* Adds space below the fixed navbar */
+  font-family: 'Arial', sans-serif;
+}
+
+/* Skill Cards */
+.skill-card {
+  background-color: #f4f4f4;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  align-items: center;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Skill Logo */
+.skill-logo {
+  width: 60px;
+  height: 60px;
+  margin-right: 20px;
+  border-radius: 5px;
+}
+
+/* Skill Content */
+.skill-content h3 {
+  color: #555;
+  font-size: 1.5rem;
+  margin-top: 5px;
+}
+
+.skill-content p {
+  color: #666;
+  font-size: 1rem;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  margin: 8px 0;
+}
+
+a {
+  color: #007acc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  .skill-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .skill-logo {
+    margin: 0 auto 15px;
+  }
+}

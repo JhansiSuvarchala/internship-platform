@@ -1,0 +1,54 @@
+body {
+    font-family: 'Helvetica', sans-serif;
+    background-color: #f4f4f4; /* Light background color for the page */
+    margin: 0;
+    padding: 0;
+}
+
+.resume-container {
+    max-width: 600px; /* Maximum width for the container */
+    margin: 50px auto; /* Center the container on the page */
+    padding: 20px; /* Padding around the container */
+    background-color: #fff; /* White background for the container */
+    border-radius: 8px; /* Rounded corners for the container */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+h1 {
+    text-align: center; /* Center the heading */
+    color: #333; /* Darker text color */
+}
+
+form {
+    display: flex;
+    flex-direction: column; /* Stack form elements vertically */
+}
+
+input, textarea {
+    margin: 10px 0; /* Space between input fields */
+    padding: 10px; /* Padding inside input fields */
+    border: 1px solid #ccc; /* Border color for input fields */
+    border-radius: 4px; /* Rounded corners for input fields */
+    font-size: 16px; /* Font size for input text */
+}
+
+input:focus, textarea:focus {
+    border-color: #007BFF; /* Change border color on focus */
+    outline: none; /* Remove default outline */
+}
+
+button {
+    margin-top: 20px; /* Space above the button */
+    padding: 10px; /* Padding inside the button */
+    border: none; /* Remove default border */
+    border-radius: 4px; /* Rounded corners for the button */
+    background-color: #007BFF; /* Button background color */
+    color: white; /* Button text color */
+    font-size: 16px; /* Font size for button text */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s; /* Smooth background color transition */
+}
+
+button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}

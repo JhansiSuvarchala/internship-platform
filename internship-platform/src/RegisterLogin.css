@@ -1,0 +1,103 @@
+
+/* Container Styling */
+.auth-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  padding: 20px;
+  font-family: "Barlow", sans-serif;
+}
+
+/* Logo Styling */
+.auth-logo {
+  width: 250px; /* Increase the width */
+  height: auto;
+  margin-bottom: 30px; /* Add more space between image and form */
+}
+
+/* Form Styling */
+.auth-form {
+  background-color: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 350px; /* Adjust form width to align with larger image */
+  text-align: center;
+}
+
+/* Input Fields */
+.auth-form input {
+  margin: 10px 0;
+  padding: 10px;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Buttons */
+.auth-form button {
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.auth-form button:hover {
+  background-color: #45a049;
+}
+
+/* Toggle Text (Switch between Login/Register) */
+.auth-form p {
+  margin-top: 10px;
+  cursor: pointer;
+  color: #4caf50;
+  transition: color 0.3s ease;
+}
+
+.auth-form p:hover {
+  color: #388e3c;
+}
+
+/* Password Container */
+.password-container {
+  position: relative;
+  width: 100%;
+}
+
+.password-container input {
+  padding-right: 40px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 1.2rem;
+  color: #555;
+}
+
+.toggle-password:hover {
+  color: #333;
+}
+
+/* Toggle Text Styling */
+.toggle-text {
+  margin-top: 10px;
+  color: #4caf50;
+  cursor: pointer;
+}
+
+/* Responsive Typography for h2 inside the form */
+.auth-form .h2 {
+  margin-bottom: 15px;
+}
